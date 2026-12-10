@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+    <form method="post">
+        <table cellpadding="6">
+            <tr>
+                <td><label for="name">Full name</label></td>
+                <td><input type="text" id="name" name="full_name" required></td>
+            </tr>
+            <tr>
+                <td><label for="password">Password</label></td>
+                <td><input type="password" id="password" name="password" required></td>
+            </tr>
+            <tr>
+                <td><label for="age">Age</label></td>
+                <td><input type="number" id="age" name="age" min="1" max="120" required></td>
+            </tr>
+            <tr>
+                <td><label for="dob">Date of birth</label></td>
+                <td><input type="date" id="dob" name="dob" required></td>
+            </tr>
+            <tr>
+                <td>Mode of study</td>
+                <td>
+                    <label><input type="radio" name="mode" value="full-time" required> Full-time</label>
+                    <label><input type="radio" name="mode" value="part-time"> Part-time</label>
+                </td>
+            </tr>
+            <tr>
+                <td>Interests</td>
+                <td>
+                    <label><input type="checkbox" name="interests" value="coding"> Coding</label>
+                    <label><input type="checkbox" name="interests" value="sports"> Sports</label>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="course">Course</label></td>
+                <td>
+                    <select id="course" name="course" size="3" required>
+                        <option value="cse">Computer Science</option>
+                        <option value="ai">Artificial Intelligence</option>
+                        <option value="ece">Electronics and Communication</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="address">Address</label></td>
+                <td><textarea id="address" name="address" rows="4" cols="30"></textarea></td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <button type="submit">Submit</button>
+                    <button type="reset">Reset</button>
+                </td>
+            </tr>
+        </table>
+    </form>
+    <p id="form-status" role="status"></p>
+    <script>
+        const form = document.querySelector("form");
+        const message = document.getElementById("form-status");
+
+        form.addEventListener("submit", function (event) {
+            event.preventDefault();
+            message.textContent = "Form validation passed.";
+        });
+
+        form.addEventListener("reset", function () {
+            message.textContent = "";
+        });
+    </script>
+</body>
+</html>
