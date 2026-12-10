@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Working with HTML Hyperlinks</title>
+</head>
+<body>
+    <h1>Working with HTML Hyperlinks</h1>
+
+    <p>The &lt;a&gt; tag creates a hyperlink.
+       The href attribute specifies where the link goes.
+       The target attribute specifies where the destination opens.</p>
+
+    <h2>1. Open a Link in the Same Tab</h2>
+    <p>Use target="_self" to open the destination in the current tab.
+       This is also the default behavior when target is omitted.</p>
+    <a href="https://www.example.com" target="_self">
+        Open Example.com in the same tab
+    </a>
+
+    <h2>2. Open a Link in a New Tab</h2>
+    <p>Use target="_blank" to open the destination in a new tab
+       or window, depending on the browser settings.</p>
+    <a href="https://www.example.com" target="_blank" rel="noopener">
+        Open Example.com in a new tab
+    </a>
+
+    <h2>3. Jump to a Section on the Same Page</h2>
+    <p>Use a # followed by the section's id in the href attribute.</p>
+    <a href="#summary">Jump to the summary</a>
+
+    <h2 id="summary">Summary</h2>
+    <p>Every link above uses href to specify a destination.
+       The first two links use target to control where the page opens.</p>
+</body>
+</html>

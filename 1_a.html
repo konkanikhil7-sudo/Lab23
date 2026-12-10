@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Working with HTML Lists</title>
+</head>
+<body>
+    <h1>Working with HTML Lists</h1>
+
+    <h2>1. Ordered List</h2>
+    <p>Use &lt;ol&gt; when the order of the items matters.
+       The browser numbers each &lt;li&gt; item automatically.</p>
+    <ol>
+        <li>Open the text editor.</li>
+        <li>Write the HTML code.</li>
+        <li>Save the file and open it in a browser.</li>
+    </ol>
+
+    <h2>2. Unordered List</h2>
+    <p>Use &lt;ul&gt; to display items as bullets.</p>
+    <ul>
+        <li>Notebook</li>
+        <li>Pen</li>
+        <li>Pencil</li>
+    </ul>
+
+    <h2>3. Nested Lists</h2>
+    <p>Place a list inside a parent &lt;li&gt; to group related items.
+       The browser indents the inner list.</p>
+    <ul>
+        <li>Fruits
+            <ul>
+                <li>Apple</li>
+                <li>Mango</li>
+            </ul>
+        </li>
+        <li>Vegetables
+            <ul>
+                <li>Carrot</li>
+                <li>Potato</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h2>4. Ordered List Inside an Unordered List</h2>
+    <p>Place an &lt;ol&gt; inside a bullet item to show numbered steps
+       for that item.</p>
+    <ul>
+        <li>Materials needed
+            <ul>
+                <li>Tea bag</li>
+                <li>Hot water</li>
+            </ul>
+        </li>
+        <li>Steps to prepare tea
+            <ol>
+                <li>Put the tea bag in a cup.</li>
+                <li>Pour hot water into the cup.</li>
+                <li>Let the tea steep for a few minutes.</li>
+            </ol>
+        </li>
+    </ul>
+
+    <h2>5. Description List</h2>
+    <p>Use &lt;dl&gt; to group terms and their descriptions.
+       Write each term in &lt;dt&gt; and its description in &lt;dd&gt;.</p>
+    <dl>
+        <dt>HTML</dt>
+        <dd>A markup language used to structure web pages.</dd>
+
+        <dt>CSS</dt>
+        <dd>A language used to style web pages.</dd>
+    </dl>
+</body>
+</html>
